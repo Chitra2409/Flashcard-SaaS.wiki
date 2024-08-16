@@ -1,6 +1,6 @@
 
 
-## ** InsightInk AI Flash Cards Generator App**
+##  InsightInk AI Flash Cards Generator App
 
 Welcome to the **InsightInk AI Flash Cards Generator App** documentation! Explore the features, architecture, and design of our cutting-edge flashcard application.
 
