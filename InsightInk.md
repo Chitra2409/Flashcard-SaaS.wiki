@@ -131,6 +131,7 @@ Our app caters to students, educators, and professionals seeking an efficient to
 1. **Environment Preparation:** Configure production environment and set up server and database.
 2. **Application Deployment:** Vercel app for  deployment.
 
+
 #### **Environment Setup**
 
 - **Production Configuration:** Set up environment variables and settings.
